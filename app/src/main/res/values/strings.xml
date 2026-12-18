@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ProArt Templates</string>
+    <string name="service_label">ProArt Templates helper</string>
+    <string name="service_desc">Shows a template button above the message box and comment box in Facebook and Messenger. It reads the chat or post on screen to suggest replies and comments, types the message you pick, and can attach the template's pictures. Nothing leaves your phone.</string>
+</resources>
